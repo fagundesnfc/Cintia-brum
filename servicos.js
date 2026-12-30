@@ -27,7 +27,7 @@ const SERVICOS = [
     categoria: "Micropigmentação e lábios",
     texto: "Micropigmentação de sobrancelhas e cor suave para os lábios.",
     fotos: [
-      ["img/retoque.jpg", "Cliente do estúdio com faixa da marca CB"],
+      ["img/micro.jpg", "Micropigmentação de sobrancelhas feita no estúdio, vista de perto"],
       ["img/lips.jpg", "Lábios vistos de perto"]
     ],
     itens: [
